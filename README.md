@@ -101,9 +101,3 @@ TEMPTRACE_AI/
 
 This is an MVP, not a validated cold-chain compliance product. It currently detects gaps and observed threshold breaches; it does not establish the actual temperature during a missing interval. Future work can add validated product-specific excursion rules, IoT ingestion, device calibration metadata, weather/power-outage evidence, image/document extraction, audit trails, and evaluation against labelled historical shipments.
 
-## 8. Before submitting
-
-- Add your own screenshots and a short demo video.
-- Test Nebius inference with your own API key and a model available to your account.
-- Add team/member details and the hackathon-required license.
-- Do not upload API keys, private shipment data, or personal information to a public repository.
